@@ -36,3 +36,16 @@ FROM products;
  from products
  group by SupplierID;
 
+/*
+ 7. What is the category ID of each category and the average price of each item in the
+category? You can answer this query by only looking at the Products table.
+ */
+SELECT CategoryID, avg(UnitPrice) AS avg_price
+from products
+group by CategoryID
+
+/*
+ 8.
+ */
+
+
