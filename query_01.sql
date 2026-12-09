@@ -42,10 +42,21 @@ category? You can answer this query by only looking at the Products table.
  */
 SELECT CategoryID, avg(UnitPrice) AS avg_price
 from products
-group by CategoryID
+group by CategoryID;
 
 /*
- 8.
+ 8.For suppliers that provide at least 5 items to Northwind, what is the supplier ID of
+each supplier and the number of items they supply? You can answer this query
+by only looking at the Products table
  */
+SELECT SupplierID, count(UnitsInStock)
+from products
+group by SupplierID
+HAVING count(UnitsInStock) >=5;
 
+/*
+ 9.List the product id, product name, and inventory value (unit price * units on
+hand). Sort the results in descending order by value. If two or more have the
+same value, order by product name.
+ */
 
