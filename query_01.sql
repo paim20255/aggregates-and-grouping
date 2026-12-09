@@ -59,4 +59,8 @@ HAVING count(UnitsInStock) >=5;
 hand). Sort the results in descending order by value. If two or more have the
 same value, order by product name.
  */
+ SELECT ProductID, ProductName, (UnitPrice * UnitsOnOrder) AS inventory_value
+ from products
+ ORDER BY inventory_value desc , ProductName desc
+
 
