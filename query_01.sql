@@ -7,5 +7,9 @@
  /*
   2.
   */
-  SELECT Salary
+  SELECT sum(Salary)
   from employees;
+
+/*
+ 3.
+ */
