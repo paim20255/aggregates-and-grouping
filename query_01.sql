@@ -13,3 +13,12 @@
 /*
  3.
  */
+SELECT min(UnitPrice)
+FROM products;
+
+/*
+ 4.
+ */
+ SELECT avg(UnitPrice)
+ from products;
+
